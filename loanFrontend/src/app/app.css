@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: hsl(0, 100%, 98%);
+}
+
+/* Toolbar Styles */
+mat-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1001;
+  background-color: #353535;
+}
+
+.toolbar-title {
+  font-size: 2.00rem;
+  font-weight: 600;
+  color: white;
+  padding-left: 20px;
+}
+
+.example-spacer {
+  flex: 1 1 auto;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 120px;
+  background: #2A2929;
+  border-right: 2px solid #34495e;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: calc(100vh - 64px);
+  left: 0;
+  top: 64px;
+  z-index: 1000;
+}
+
+.sidebar-header {
+  padding: 1.5rem 1rem;
+  border-bottom: 2px solid #34495e;
+  background: #1a252f;
+}
+
+.sidebar-header h2 {
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  line-height: 1.3;
+  word-wrap: break-word;
+}
+
+.sidebar-nav {
+  flex: 1;
+  padding: 1rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 0.5rem;
+  color: #95a5a6;
+  text-decoration: none;
+  transition: all 0.3s;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+  background: rgba(52, 152, 219, 0.1);
+  color: #3498db;
+}
+
+.nav-item.active {
+  background: rgba(52, 152, 219, 0.2);
+  color: #3498db;
+  border-left-color: #3498db;
+}
+
+.nav-icon {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-icon svg {
+  width: 28px;
+  height: 28px;
+}
+
+.nav-item span {
+  font-size: 0.75rem;
+  text-align: center;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  margin-left: 120px;
+  margin-top: 64px;
+  min-height: calc(100vh - 64px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    border-right: none;
+    border-bottom: 2px solid #34495e;
+  }
+
+  .sidebar-nav {
+    flex-direction: row;
+    padding: 0.5rem;
+    justify-content: space-around;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .sidebar-header h2 {
+    font-size: 1.2rem;
+  }
+
+  .nav-item {
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
+
+  .nav-item.active {
+    border-left-color: transparent;
+    border-bottom-color: #3498db;
+  }
+}

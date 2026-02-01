@@ -1,0 +1,137 @@
+<div class="form-container">
+  <div class="alert alert-success" *ngIf="successMessage">
+    ✓ {{ successMessage }}
+  </div>
+
+  <div class="alert alert-error" *ngIf="errorMessage">
+    ✗ {{ errorMessage }}
+  </div>
+
+  <form [formGroup]="loanForm" (ngSubmit)="onSubmit()" class="loan-form">
+    <div class="form-grid">
+      <!-- User ID -->
+      <div class="form-group">
+        <label for="userId">User ID *</label>
+        <input
+          type="text"
+          id="userId"
+          formControlName="userId"
+          placeholder="U001"
+          class="form-control"
+          [class.invalid]="submitted && f['userId'].errors"
+        />
+        <div class="error-message" *ngIf="submitted && f['userId'].errors">
+          <span *ngIf="f['userId'].errors['required']">User ID is required</span>
+          <span *ngIf="f['userId'].errors['pattern']">Format: U### (e.g., U001)</span>
+        </div>
+      </div>
+
+      <!-- Date -->
+      <div class="form-group">
+        <label for="date">Date *</label>
+        <input
+          type="date"
+          id="date"
+          formControlName="date"
+          class="form-control"
+          [class.invalid]="submitted && f['date'].errors"
+        />
+        <div class="error-message" *ngIf="submitted && f['date'].errors">
+          <span *ngIf="f['date'].errors['required']">Date is required</span>
+        </div>
+      </div>
+
+      <!-- Item -->
+      <div class="form-group">
+        <label for="item">Item *</label>
+        <select
+          id="item"
+          formControlName="item"
+          class="form-control"
+          [class.invalid]="submitted && f['item'].errors"
+        >
+          <option value="">Select an item</option>
+          <option *ngFor="let item of items" [value]="item">{{ item }}</option>
+        </select>
+        <div class="error-message" *ngIf="submitted && f['item'].errors">
+          <span *ngIf="f['item'].errors['required']">Item is required</span>
+        </div>
+      </div>
+
+      <!-- Department -->
+      <div class="form-group">
+        <label for="department">Department *</label>
+        <select
+          id="department"
+          formControlName="department"
+          class="form-control"
+          [class.invalid]="submitted && f['department'].errors"
+        >
+          <option value="">Select a department</option>
+          <option *ngFor="let dept of departments" [value]="dept">{{ dept }}</option>
+        </select>
+        <div class="error-message" *ngIf="submitted && f['department'].errors">
+          <span *ngIf="f['department'].errors['required']">Department is required</span>
+        </div>
+      </div>
+
+      <!-- Status -->
+      <div class="form-group">
+        <label for="status">Status *</label>
+        <select
+          id="status"
+          formControlName="status"
+          class="form-control"
+          [class.invalid]="submitted && f['status'].errors"
+        >
+          <option *ngFor="let status of statuses" [value]="status">{{ status }}</option>
+        </select>
+        <div class="error-message" *ngIf="submitted && f['status'].errors">
+          <span *ngIf="f['status'].errors['required']">Status is required</span>
+        </div>
+      </div>
+
+      <!-- Condition -->
+      <div class="form-group">
+        <label for="condition">Condition *</label>
+        <select
+          id="condition"
+          formControlName="condition"
+          class="form-control"
+          [class.invalid]="submitted && f['condition'].errors"
+        >
+          <option *ngFor="let cond of conditions" [value]="cond">{{ cond }}</option>
+        </select>
+        <div class="error-message" *ngIf="submitted && f['condition'].errors">
+          <span *ngIf="f['condition'].errors['required']">Condition is required</span>
+        </div>
+      </div>
+
+      <!-- Overdue Days -->
+      <div class="form-group">
+        <label for="overdueDays">Overdue Days *</label>
+        <input
+          type="number"
+          id="overdueDays"
+          formControlName="overdueDays"
+          min="0"
+          class="form-control"
+          [class.invalid]="submitted && f['overdueDays'].errors"
+        />
+        <div class="error-message" *ngIf="submitted && f['overdueDays'].errors">
+          <span *ngIf="f['overdueDays'].errors['required']">Overdue days is required</span>
+          <span *ngIf="f['overdueDays'].errors['min']">Must be 0 or greater</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-actions">
+      <button type="submit" class="btn btn-primary">
+        <span>💾</span> Submit Loan Record
+      </button>
+      <button type="button" class="btn btn-secondary" (click)="loanForm.reset({status: 'On-Time', condition: 'Good', overdueDays: 0}); submitted = false">
+        <span>🔄</span> Reset Form
+      </button>
+    </div>
+  </form>
+</div>

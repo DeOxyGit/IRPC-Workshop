@@ -1,0 +1,371 @@
+[
+    {
+        "User ID":"U019",
+        "Date":"2023-09-15",
+        "Item":"Macbook Pro",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U013",
+        "Date":"2023-09-14",
+        "Item":"Projector",
+        "Department":"Engineering",
+        "Status":"Never Returned",
+        "Condition":"Unknown",
+        "Overdue Days":999
+    },
+    {
+        "User ID":"U005",
+        "Date":"2023-09-09",
+        "Item":"VR Headset",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U005",
+        "Date":"2023-09-19",
+        "Item":"DSLR Camera",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U007",
+        "Date":"2023-09-18",
+        "Item":"Macbook Pro",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U011",
+        "Date":"2023-09-16",
+        "Item":"Wacom Tablet",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U012",
+        "Date":"2023-09-11",
+        "Item":"DSLR Camera",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Scratched",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U003",
+        "Date":"2023-09-15",
+        "Item":"Macbook Pro",
+        "Department":"IT",
+        "Status":"Late",
+        "Condition":"Good",
+        "Overdue Days":5
+    },
+    {
+        "User ID":"U006",
+        "Date":"2023-09-06",
+        "Item":"DSLR Camera",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U005",
+        "Date":"2023-09-04",
+        "Item":"DSLR Camera",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U004",
+        "Date":"2023-09-17",
+        "Item":"Projector",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Unknown",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U008",
+        "Date":"2023-09-10",
+        "Item":"iPad Pro",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U001",
+        "Date":"2023-09-01",
+        "Item":"Macbook Pro",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U014",
+        "Date":"2023-09-20",
+        "Item":"Macbook Pro",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U010",
+        "Date":"2023-09-08",
+        "Item":"VR Headset",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U011",
+        "Date":"2023-09-10",
+        "Item":"Projector",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Broken",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U016",
+        "Date":"2023-09-17",
+        "Item":"VR Headset",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Broken",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U006",
+        "Date":"2023-09-08",
+        "Item":"Wacom Tablet",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U013",
+        "Date":"2023-09-04",
+        "Item":"Projector",
+        "Department":"Engineering",
+        "Status":"Never Returned",
+        "Condition":"Unknown",
+        "Overdue Days":999
+    },
+    {
+        "User ID":"U013",
+        "Date":"2023-09-03",
+        "Item":"iPad Pro",
+        "Department":"Engineering",
+        "Status":"Never Returned",
+        "Condition":"Unknown",
+        "Overdue Days":999
+    },
+    {
+        "User ID":"U003",
+        "Date":"2023-09-03",
+        "Item":"Wacom Tablet",
+        "Department":"IT",
+        "Status":"Late",
+        "Condition":"Good",
+        "Overdue Days":3
+    },
+    {
+        "User ID":"U019",
+        "Date":"2023-09-01",
+        "Item":"Macbook Pro",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U020",
+        "Date":"2023-09-12",
+        "Item":"DSLR Camera",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Unknown",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U020",
+        "Date":"2023-09-18",
+        "Item":"VR Headset",
+        "Department":"Marketing",
+        "Status":"Late",
+        "Condition":"Scratched",
+        "Overdue Days":3
+    },
+    {
+        "User ID":"U007",
+        "Date":"2023-09-11",
+        "Item":"Wacom Tablet",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U014",
+        "Date":"2023-09-06",
+        "Item":"DSLR Camera",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U001",
+        "Date":"2023-09-02",
+        "Item":"iPad Pro",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U001",
+        "Date":"2023-09-02",
+        "Item":"iPad Pro",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U002",
+        "Date":"2023-09-02",
+        "Item":"Macbook Pro",
+        "Department":"IT",
+        "Status":"Late",
+        "Condition":"Good",
+        "Overdue Days":7
+    },
+    {
+        "User ID":"U008",
+        "Date":"2023-09-20",
+        "Item":"Macbook Pro",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U012",
+        "Date":"2023-09-07",
+        "Item":"Wacom Tablet",
+        "Department":"Marketing",
+        "Status":"Late",
+        "Condition":"Scratched",
+        "Overdue Days":3
+    },
+    {
+        "User ID":"U016",
+        "Date":"2023-09-14",
+        "Item":"Macbook Pro",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Scratched",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U009",
+        "Date":"2023-09-13",
+        "Item":"Macbook Pro",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U020",
+        "Date":"2023-09-05",
+        "Item":"VR Headset",
+        "Department":"Marketing",
+        "Status":"On-Time",
+        "Condition":"Unknown",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U014",
+        "Date":"2023-09-12",
+        "Item":"Projector",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U007",
+        "Date":"2023-09-07",
+        "Item":"DSLR Camera",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U014",
+        "Date":"2023-09-09",
+        "Item":"iPad Pro",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U010",
+        "Date":"2023-09-19",
+        "Item":"Projector",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U014",
+        "Date":"2023-09-05",
+        "Item":"Projector",
+        "Department":"Engineering",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U018",
+        "Date":"2023-09-13",
+        "Item":"VR Headset",
+        "Department":"Design",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    },
+    {
+        "User ID":"U016",
+        "Date":"2023-09-16",
+        "Item":"Wacom Tablet",
+        "Department":"Business",
+        "Status":"On-Time",
+        "Condition":"Good",
+        "Overdue Days":0
+    }
+]

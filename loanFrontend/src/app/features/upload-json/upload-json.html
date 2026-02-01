@@ -1,0 +1,102 @@
+<div class="upload-container">
+  <div class="upload-card">
+    <h1>Upload JSON File</h1>
+    
+    @if (!showPreview) {
+      <div class="upload-area">
+        <input 
+          type="file" 
+          accept=".json" 
+          (change)="onFileSelected($event)"
+          id="fileInput"
+          hidden
+        />
+        <label for="fileInput" class="upload-label">
+          <div class="upload-icon">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+          </div>
+          <p class="upload-text">Click to upload JSON file</p>
+          <p class="upload-subtext">or drag and drop</p>
+        </label>
+      </div>
+      
+      @if (errorMessage) {
+        <div class="error-message">{{ errorMessage }}</div>
+      }
+    }
+    
+    @if (showPreview) {
+      <div class="preview-section">
+        <div class="preview-header">
+          <h2>Preview Data ({{ uploadedData.length }} records)</h2>
+          <div class="preview-actions">
+            <button class="btn-secondary" (click)="cancel()">Cancel</button>
+            <button class="btn-primary" (click)="submitSelectedRecords()">
+              Submit Selected ({{ getSelectedCount() }})
+            </button>
+          </div>
+        </div>
+        
+        @if (errorMessage) {
+          <div class="error-message">{{ errorMessage }}</div>
+        }
+        
+        <div class="table-controls">
+          <label class="select-all-label">
+            <input 
+              type="checkbox" 
+              [checked]="selectedRecords.size === uploadedData.length"
+              (change)="toggleSelectAll()"
+            />
+            Select All
+          </label>
+        </div>
+        
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Select</th>
+                <th>User ID</th>
+                <th>Date</th>
+                <th>Item</th>
+                <th>Department</th>
+                <th>Status</th>
+                <th>Condition</th>
+                <th>Overdue Days</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (record of uploadedData; track $index) {
+                <tr [class.selected-row]="isSelected($index)">
+                  <td class="checkbox-cell">
+                    <input 
+                      type="checkbox" 
+                      [checked]="isSelected($index)"
+                      (change)="toggleSelection($index)"
+                    />
+                  </td>
+                  <td>{{ record['User ID'] }}</td>
+                  <td>{{ record['Date'] }}</td>
+                  <td>{{ record['Item'] }}</td>
+                  <td>{{ record['Department'] }}</td>
+                  <td>
+                    <span class="status-badge" [class]="record['Status'].toLowerCase().replace(' ', '-')">
+                      {{ record['Status'] }}
+                    </span>
+                  </td>
+                  <td>{{ record['Condition'] }}</td>
+                  <td>{{ record['Overdue Days'] }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </div>
+    }
+  </div>
+</div>

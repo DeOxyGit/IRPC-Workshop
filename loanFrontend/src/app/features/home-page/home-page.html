@@ -1,0 +1,93 @@
+<div class="dashboard-container">
+
+  <div class="stats-grid">
+
+    <div class="stat-card success">
+      <div class="stat-icon">
+        <mat-icon>check_circle</mat-icon>
+      </div>
+      <div class="stat-info">
+        <h3>{{ onTimeLoans }}</h3>
+        <p>On-Time</p>
+      </div>
+    </div>
+
+    <div class="stat-card warning">
+      <div class="stat-icon">
+        <mat-icon>warning</mat-icon>
+      </div>
+      <div class="stat-info">
+        <h3>{{ overdueLoans }}</h3>
+        <p>Overdue</p>
+      </div>
+    </div>
+
+    <div class="stat-card danger">
+      <div class="stat-icon">
+        <mat-icon>cancel</mat-icon>
+      </div>
+      <div class="stat-info">
+        <h3>{{ neverReturned }}</h3>
+        <p>Never Returned</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="filter-section">
+    <button class="filter-btn" (click)="filterByStatus('All')">All</button>
+    <button class="filter-btn" (click)="filterByStatus('On-Time')">On-Time</button>
+    <button class="filter-btn" (click)="filterByStatus('Overdue')">Overdue</button>
+    <button class="filter-btn" (click)="filterByStatus('Never Returned')">Never Returned</button>
+    <button class="download-btn" (click)="downloadJSON()">
+      <mat-icon>download</mat-icon>
+      Download JSON
+    </button>
+  </div>
+
+  <div class="table-container">
+    <table class="loan-table" matSort (matSortChange)="sortData($event)">
+      <thead>
+        <tr>
+          <th mat-sort-header="userId">User ID</th>
+          <th mat-sort-header="date">Date</th>
+          <th mat-sort-header="item">Item</th>
+          <th mat-sort-header="department">Department</th>
+          <th mat-sort-header="status">Status</th>
+          <th mat-sort-header="condition">Condition</th>
+          <th mat-sort-header="overdueDays">Overdue Days</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let loan of paginatedLoans" 
+            [class.overdue]="loan.Status === 'Overdue'"
+            [class.never-returned]="loan.Status === 'Never Returned'"
+            [class.on-time]="loan.Status === 'On-Time'">
+          <td>{{ loan['User ID'] }}</td>
+          <td>{{ loan.Date }}</td>
+          <td>{{ loan.Item }}</td>
+          <td>{{ loan.Department }}</td>
+          <td>
+            <span class="status-badge" 
+                  [class.status-ontime]="loan.Status === 'On-Time'"
+                  [class.status-late]="loan.Status === 'Late'"
+                  [class.status-overdue]="loan.Status === 'Overdue'"
+                  [class.status-never]="loan.Status === 'Never Returned'">
+              {{ loan.Status }}
+            </span>
+          </td>
+          <td>{{ loan.Condition }}</td>
+          <td>{{ loan['Overdue Days'] }}</td>
+        </tr>
+      </tbody>
+    </table>
+    
+    <mat-paginator 
+      [length]="filteredLoans.length"
+      [pageSize]="pageSize"
+      [pageSizeOptions]="pageSizeOptions"
+      [pageIndex]="pageIndex"
+      (page)="onPageChange($event)"
+      showFirstLastButtons>
+    </mat-paginator>
+  </div>
+</div>
